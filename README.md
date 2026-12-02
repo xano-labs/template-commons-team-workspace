@@ -1,5 +1,5 @@
 <!-- xano-template-links: written by xano-templates scripts/template-repo.sh -->
-[![Try in Xano Studio](https://app.xano.com/assets/badges/try-in-xano-studio-dark.svg)](https://app.xano.com/try?repo=xano-labs/template-commons-team-workspace&ref=embed)
+[![Try in Xano Studio](https://app.dev.xano.com/assets/badges/try-in-xano-studio-dark.svg)](https://app.dev.xano.com/try?repo=xano-labs/template-commons-team-workspace&ref=embed)
 
 **Live page and video:** https://commons.xano-template-test.com/
 <!-- /xano-template-links -->

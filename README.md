@@ -1,3 +1,9 @@
+<!-- xano-template-links: written by xano-templates scripts/template-repo.sh -->
+[![Try in Xano Studio](https://app.xano.com/assets/badges/try-in-xano-studio-dark.svg)](https://app.xano.com/try?repo=xano-labs/template-commons-team-workspace&ref=embed)
+
+**Live page and video:** https://commons.xano-template-test.com/
+<!-- /xano-template-links -->
+
 # Commons
 
 Chat, tasks, docs, customers and files for a small team, with AI agents that work as members and ask before they act.
